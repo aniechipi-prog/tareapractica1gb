@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Ejercicio 1: Título de la página -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi primera página web</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =====================================================
+       EJERCICIO 7 & 8: Barra de navegación + Responsiva
+  ====================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">GL<span class="accent">.</span></div>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <!-- Enlaces internos -->
+      <li><a href="#biografia">Biografía</a></li>
+      <li><a href="#pasatiempos">Pasatiempos</a></li>
+      <li><a href="#paises">Países</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <!-- Ejercicio 7: enlaces externos a redes sociales -->
+      <li><a href="https://github.com/" target="_blank" class="social-link">GitHub</a></li>
+      <li><a href="https://linkedin.com/" target="_blank" class="social-link">LinkedIn</a></li>
+    </ul>
+  </nav>
+
+  <!-- =====================================================
+       EJERCICIO 5 & 10: Encabezado / Hero con biografía
+  ====================================================== -->
+  <header class="hero" id="inicio">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <!-- Ejercicio 1: h1 "Hola, mundo!" -->
+        <p class="pre-heading">// Hola, mundo!</p>
+        <h1 class="hero-name">Gabriel<br/><span class="accent">López</span></h1>
+        <p class="hero-sub">Desarrollador & Entusiasta de la Computación</p>
+        <!-- Ejercicio 1: párrafo con nombre -->
+        <p class="hero-desc">
+          Mi nombre es <strong>Gabriel López</strong>. Soy un apasionado de la tecnología,
+          el código y todo lo que se puede construir con una computadora y creatividad.
+        </p>
+        <div class="hero-cta">
+          <a href="#contacto" class="btn-primary">Contáctame</a>
+          <a href="#biografia" class="btn-ghost">Saber más</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-block">
+          <span class="cb-dot red"></span>
+          <span class="cb-dot yellow"></span>
+          <span class="cb-dot green"></span>
+          <pre><code><span class="kw">const</span> gabriel = {
+  <span class="str">nombre</span>: <span class="val">"Gabriel López"</span>,
+  <span class="str">rol</span>: <span class="val">"Dev"</span>,
+  <span class="str">ciudad</span>: <span class="val">"Ecuador"</span>,
+  <span class="str">pasiones</span>: [
+    <span class="val">"código"</span>,
+    <span class="val">"hardware"</span>,
+    <span class="val">"gaming"</span>
+  ]
+};</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">↓</div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         EJERCICIO 5 & 10: Sección Biografía (fondo, color fuente, tamaño encabezado)
+    ====================================================== -->
+    <section class="bio-section" id="biografia">
+      <div class="container">
+        <div class="section-label">// 01 — Sobre mí</div>
+        <h2 class="section-title">Biografía</h2>
+        <div class="bio-grid">
+          <div class="bio-text">
+            <p>
+              Nací con una curiosidad innata por entender cómo funcionan las cosas.
+              Desde pequeño me fascinaron las computadoras y los videojuegos, lo que
+              me llevó a explorar el mundo de la programación y el hardware.
+            </p>
+            <p>
+              Hoy combino mis estudios con proyectos personales: construyo PCs,
+              desarrollo aplicaciones web, juego en competencias de e-sports y
+              participo activamente en comunidades de tecnología y ciberseguridad.
+            </p>
+            <p>
+              Mi meta es convertirme en un desarrollador full-stack especializado
+              en sistemas de alto rendimiento y contribuir a proyectos de código abierto.
+            </p>
+          </div>
+          <div class="bio-stats">
+            <div class="stat-card"><span class="stat-num">3+</span><span class="stat-label">Años programando</span></div>
+            <div class="stat-card"><span class="stat-num">15+</span><span class="stat-label">Proyectos</span></div>
+            <div class="stat-card"><span class="stat-num">5+</span><span class="stat-label">Lenguajes</span></div>
+            <div class="stat-card"><span class="stat-num">∞</span><span class="stat-label">Curiosidad</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EJERCICIO 2: Enlaces y listas de pasatiempos
+    ====================================================== -->
+    <section class="hobbies-section" id="pasatiempos">
+      <div class="container">
+        <div class="section-label">// 02 — Lo que me apasiona</div>
+        <h2 class="section-title">Pasatiempos</h2>
+
+        <!-- Ejercicio 2: enlace a red social -->
+        <p class="hobby-intro">
+          Sígueme en
+          <a href="https://github.com/" target="_blank" class="inline-link">GitHub</a>
+          para ver mis proyectos más recientes.
+        </p>
+
+        <!-- Ejercicio 2: lista no ordenada con pasatiempos -->
+        <div class="hobbies-grid">
+          <ul class="hobby-list">
+            <li>
+              <span class="hobby-icon">💻</span>
+              <div>
+                <strong>Programación</strong>
+                <p>Desarrollo de aplicaciones web, scripts de automatización y proyectos open source.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hobby-icon">🔧</span>
+              <div>
+                <strong>Ensamblaje de PCs</strong>
+                <p>Construir y optimizar computadoras de alto rendimiento para gaming y edición.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hobby-icon">🎮</span>
+              <div>
+                <strong>Gaming & E-sports</strong>
+                <p>Competencias en línea, estrategia y análisis de mecánicas de videojuegos.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hobby-icon">🔐</span>
+              <div>
+                <strong>Ciberseguridad</strong>
+                <p>Participación en CTFs y aprendizaje de técnicas éticas de hacking.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hobby-icon">🤖</span>
+              <div>
+                <strong>Inteligencia Artificial</strong>
+                <p>Experimentar con modelos de ML, prompting y automatización inteligente.</p>
+              </div>
+            </li>
+          </ul>
+          <div class="hobby-featured">
+            <div class="terminal">
+              <div class="term-bar">
+                <span class="cb-dot red"></span>
+                <span class="cb-dot yellow"></span>
+                <span class="cb-dot green"></span>
+                <span class="term-title">terminal</span>
+              </div>
+              <div class="term-body">
+                <p><span class="prompt">gabriel@pc</span><span class="path">:~$</span> cat hobbies.txt</p>
+                <p class="out">→ Programación Web</p>
+                <p class="out">→ Ensamblaje de PCs</p>
+                <p class="out">→ Gaming & E-sports</p>
+                <p class="out">→ Ciberseguridad</p>
+                <p class="out">→ Inteligencia Artificial</p>
+                <p><span class="prompt">gabriel@pc</span><span class="path">:~$</span> <span class="cursor">█</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EJERCICIO 3: Tabla de países y capitales
+    ====================================================== -->
+    <section class="table-section" id="paises">
+      <div class="container">
+        <div class="section-label">// 03 — Datos del mundo</div>
+        <h2 class="section-title">Países y Capitales</h2>
+        <div class="table-wrapper">
+          <table class="countries-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>País</th>
+                <th>Capital</th>
+                <th>Continente</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>01</td>
+                <td>🇪🇨 Ecuador</td>
+                <td>Quito</td>
+                <td>América del Sur</td>
+              </tr>
+              <tr>
+                <td>02</td>
+                <td>🇯🇵 Japón</td>
+                <td>Tokio</td>
+                <td>Asia</td>
+              </tr>
+              <tr>
+                <td>03</td>
+                <td>🇩🇪 Alemania</td>
+                <td>Berlín</td>
+                <td>Europa</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EJERCICIO 6: Diseño de caja con slider
+    ====================================================== -->
+    <section class="slider-section">
+      <div class="container">
+        <div class="section-label">// 04 — Mis habilidades</div>
+        <h2 class="section-title">Skills</h2>
+        <!-- Ejercicio 6: caja con borde, fondo coloreado, texto centrado y slider -->
+        <div class="skills-box">
+          <div class="slider-wrapper">
+            <div class="slider-track" id="sliderTrack">
+              <div class="slide active">
+                <div class="slide-icon">🌐</div>
+                <h3>HTML & CSS</h3>
+                <p>Estructuras semánticas, diseño responsivo, animaciones y layouts modernos con Grid y Flexbox.</p>
+              </div>
+              <div class="slide">
+                <div class="slide-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Programación funcional, manipulación del DOM, APIs asíncronas y frameworks modernos.</p>
+              </div>
+              <div class="slide">
+                <div class="slide-icon">🐍</div>
+                <h3>Python</h3>
+                <p>Automatización, scripts de análisis de datos, bots y proyectos de Machine Learning.</p>
+              </div>
+              <div class="slide">
+                <div class="slide-icon">🛠️</div>
+                <h3>Hardware & Redes</h3>
+                <p>Ensamblaje de PCs, configuración de redes locales, troubleshooting y overclocking.</p>
+              </div>
+              <div class="slide">
+                <div class="slide-icon">🔒</div>
+                <h3>Ciberseguridad</h3>
+                <p>Análisis de vulnerabilidades, CTF challenges, uso de herramientas como Kali Linux y Wireshark.</p>
+              </div>
+            </div>
+            <div class="slider-controls">
+              <button class="slider-btn" id="prevBtn" aria-label="Anterior">&#8592;</button>
+              <div class="slider-dots" id="sliderDots"></div>
+              <button class="slider-btn" id="nextBtn" aria-label="Siguiente">&#8594;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EJERCICIO 9: Galería de imágenes con lightbox
+    ====================================================== -->
+    <section class="gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-label">// 05 — Visual</div>
+        <h2 class="section-title">Galería</h2>
+        <p class="gallery-hint">Haz clic en una imagen para verla ampliada</p>
+        <div class="gallery-grid">
+          <!-- Imágenes de pasatiempos (usando placeholders SVG inline) -->
+          <div class="gallery-item" data-index="0">
+            <div class="gallery-img" style="background: linear-gradient(135deg,#1a1a2e,#16213e);">
+              <div class="gallery-placeholder">
+                <span class="g-icon">💻</span>
+                <span>Programación</span>
+              </div>
+              <div class="gallery-overlay"><span>Ver</span></div>
+            </div>
+            <p>Setup de programación</p>
+          </div>
+          <div class="gallery-item" data-index="1">
+            <div class="gallery-img" style="background: linear-gradient(135deg,#0f3460,#533483);">
+              <div class="gallery-placeholder">
+                <span class="g-icon">🔧</span>
+                <span>Ensamblaje PC</span>
+              </div>
+              <div class="gallery-overlay"><span>Ver</span></div>
+            </div>
+            <p>Ensamblaje de PC gaming</p>
+          </div>
+          <div class="gallery-item" data-index="2">
+            <div class="gallery-img" style="background: linear-gradient(135deg,#1b1b2f,#2b2d42);">
+              <div class="gallery-placeholder">
+                <span class="g-icon">🎮</span>
+                <span>Gaming</span>
+              </div>
+              <div class="gallery-overlay"><span>Ver</span></div>
+            </div>
+            <p>Sesión de gaming competitivo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lbClose">✕</button>
+      <button class="lightbox-prev" id="lbPrev">‹</button>
+      <div class="lightbox-content" id="lightboxContent"></div>
+      <button class="lightbox-next" id="lbNext">›</button>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- =====================================================
+         EJERCICIO 4: Formulario de contacto
+    ====================================================== -->
+    <section class="contact-section" id="contacto">
+      <div class="container">
+        <div class="section-label">// 06 — Hablemos</div>
+        <h2 class="section-title">Contacto</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>¿Tienes un proyecto en mente?</h3>
+            <p>Estoy disponible para colaboraciones, proyectos freelance y oportunidades de trabajo. No dudes en escribirme.</p>
+            <div class="contact-links">
+              <a href="https://github.com/" target="_blank">→ GitHub</a>
+              <a href="https://linkedin.com/" target="_blank">→ LinkedIn</a>
+            </div>
+          </div>
+          <!-- Ejercicio 4: formulario con nombre, email, edad + botón de envío -->
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/gabriel@ejemplo.com" method="POST">
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde mi portfolio" />
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="edad">Edad</label>
+              <input type="number" id="edad" name="edad" placeholder="Tu edad" min="1" max="120" required />
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Enviar mensaje →</button>
+          </form>
+        </div>
+        <div class="form-success" id="formSuccess">
+          ✓ ¡Mensaje enviado! Te responderé pronto.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       EJERCICIO 10: Pie de página
+  ====================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">GL<span class="accent">.</span></div>
+          <p>Gabriel López — Desarrollador & Entusiasta de la Computación</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#biografia">Biografía</a></li>
+            <li><a href="#pasatiempos">Pasatiempos</a></li>
+            <li><a href="#paises">Países</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Redes sociales</h4>
+          <ul>
+            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+            <li><a href="https://linkedin.com/" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Gabriel López. Hecho con HTML & CSS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
